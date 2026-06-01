@@ -1,6 +1,0 @@
-{
-  "dataset_path": "Dataset",
-  "model_name": "cnn",
-  "epochs": 2,
-  "img_size": 224
-}
